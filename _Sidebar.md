@@ -1,4 +1,4 @@
-# Basucs
+# Basics
 * [Home][home]
 * [Hardware and software requirements][reqs]
 * [Branches and Python][pybra]
